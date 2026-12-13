@@ -51,6 +51,12 @@ Or start it in production mode:
 npm start
 ```
 
+Run the automated unit tests with:
+
+```bash
+npm test
+```
+
 The server will run at:
 
 ```text

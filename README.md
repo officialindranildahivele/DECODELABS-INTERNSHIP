@@ -56,6 +56,9 @@ This repository demonstrates clean frontend and backend engineering with polishe
 ### Tools
 - Git
 - GitHub
+- GitHub Actions
+- Jest
+- Python unittest
 - VS Code
 - Postman
 
@@ -67,6 +70,8 @@ This repository demonstrates clean frontend and backend engineering with polishe
 - Express Middleware
 - Error Handling
 - Input Validation
+- Unit Testing
+- Continuous Integration
 - Git & GitHub Workflow
 - Documentation
 - Project Structure
@@ -109,6 +114,16 @@ Then open:
 
 ```text
 http://localhost:8000
+```
+
+## Automated tests
+
+The GitHub Actions workflow runs the Project 1 contact endpoint tests and the Project 2 Jest unit tests on pushes and pull requests. Run them locally from the repository root:
+
+```bash
+python3 -m unittest discover -s Project1/tests -v
+npm ci --prefix Project2
+npm test --prefix Project2
 ```
 
 ## Author 👨‍💻

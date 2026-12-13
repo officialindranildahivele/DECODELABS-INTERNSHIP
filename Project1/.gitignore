@@ -12,3 +12,7 @@ Thumbs.db
 # Build artifacts
 /dist/
 /build/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
