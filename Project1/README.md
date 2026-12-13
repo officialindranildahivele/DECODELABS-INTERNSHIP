@@ -49,6 +49,14 @@ python3 server.py
 
 4. Visit http://localhost:8000
 
+## Tests
+
+Run the contact endpoint tests from the repository root:
+
+```bash
+python3 -m unittest discover -s Project1/tests -v
+```
+
 ## Usage
 
 This project is ideal for showcasing a responsive agency-style homepage, portfolio landing page, or front-end portfolio concept.
